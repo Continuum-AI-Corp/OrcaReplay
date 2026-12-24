@@ -21,6 +21,8 @@
 
 <br clear="right">
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-continuum-ai-corp-orcareplay-c4af2c26/badge.svg)](https://www.tensorblock.co/mcp/servers/github-continuum-ai-corp-orcareplay-c4af2c26)
+
 [![License](https://img.shields.io/badge/code-Apache--2.0-blue)](../../LICENSE)
 [![Spec](https://img.shields.io/badge/trace%20spec-CC%20BY%204.0-blue)](../../spec/orca-trace-v0.md)
 [![Node](https://img.shields.io/badge/node-20%2B-brightgreen)](#التثبيت)
